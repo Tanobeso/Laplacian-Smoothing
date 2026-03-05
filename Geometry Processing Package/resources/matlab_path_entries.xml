@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<paths>
+  <path>.</path>
+  <path>algebra</path>
+  <path>data</path>
+  <path>graphics</path>
+  <path>io</path>
+  <path>misc</path>
+  <path>parameterization</path>
+  <path>topology</path>
+  <path>tutorial</path>
+</paths>
